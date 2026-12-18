@@ -21,3 +21,6 @@ Needs numpy, pandas, scikit-learn, matplotlib. Runtime about 1 minute.
 
 ## App
     cd code && pip install streamlit plotly && streamlit run app.py
+
+
+Live app: https://science-project-jq9m8hucxzwbcqssjtnogv.streamlit.app/
