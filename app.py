@@ -6,8 +6,8 @@ st.set_page_config(layout="wide", page_title="Solar wind anomalies")
 
 @st.cache_data
 def load():
-    r = pd.read_csv("../results/flags.csv", index_col=0, parse_dates=True)
-    c = pd.read_csv("../results/anomaly_catalogue.csv", parse_dates=["start", "end"])
+    r = pd.read_csv("flags.csv", index_col=0, parse_dates=True)
+    c = pd.read_csv("anomaly_catalogue.csv", parse_dates=["start", "end"])
     return r, c
 
 res, cat = load()
