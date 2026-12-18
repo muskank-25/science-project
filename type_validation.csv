@@ -1,0 +1,7 @@
+type_guess,n,icme_overlap,geoeffective,median_Dst,icme_overlap_2015_20,icme_overlap_2021_26
+HSS candidate,12,0.25,0.58,-50.0,0.0,0.38
+ICME candidate (low Tp/Tex),30,0.93,0.67,-82.0,0.85,1.0
+SIR/CIR candidate (compression + rising V),31,0.16,0.61,-56.0,0.0,0.28
+Shock / sheath candidate,28,0.54,0.86,-78.0,0.43,0.64
+Strong-field ICME-like candidate (weak evidence),40,0.62,0.85,-81.5,0.85,0.52
+Unclassified,61,0.33,0.26,-27.0,0.11,0.42

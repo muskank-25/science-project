@@ -1,0 +1,5 @@
+method,flagged_hours,flagged_pct,intervals,episodes,storm_recall_48h,n_storms,geoeff_precision,episode_precision,base_precision,base_recall,base_f1,base_jaccard,rc_precision,rc_recall,rc_f1,rc_icmes_hit,rc_dst100_icmes_hit
+Statistical (rolling MAD z>4),4621,4.432,401,325,0.742,264,0.434,0.431,0.806,0.435,0.565,0.394,0.395,0.255,0.31,0.675,0.949
+IsolationForest,3089,2.963,351,292,0.777,264,0.501,0.497,0.692,0.25,0.368,0.225,0.433,0.189,0.263,0.732,0.974
+LOF,3089,2.963,332,233,0.693,264,0.34,0.365,0.476,0.172,0.253,0.145,0.434,0.189,0.263,0.784,0.897
+Consensus (Stat & IF),1844,1.769,209,187,0.633,264,0.589,0.578,0.915,0.197,0.325,0.194,0.541,0.14,0.223,0.541,0.846
