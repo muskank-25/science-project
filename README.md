@@ -1,4 +1,5 @@
 # Solar wind anomaly detection (OMNI2 hourly, 2015-01-01 to 2026-11-23)
+https://science-project-jq9m8hucxzwbcqssjtnogv.streamlit.app/
 
 ## Layout
 - code/solar_wind_anomaly.py    full pipeline: load -> preprocess -> EDA -> statistical + Isolation Forest + LOF -> catalogue
